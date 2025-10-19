@@ -22,18 +22,30 @@
                     <div class="firma">${vizitka.firma}</div>
                     <div class="udaje">
                         <div class="adresa">
-                            <div>${vizitka.ulice}/11</div>
+                            <div>${vizitka.ulice}</div>
                             <div>${vizitka.obecPSC}</div>
                         </div>
                         <div class="kontakty">
-                            <div><i class="las la-at"></i> <span>${vizitka.email}</span></div>
-                            <div><i class="las la-phone-alt"></i> <span>${vizitka.telefon}</span></div>
-                            <div><i class="las la-globe"></i> <span>${vizitka.web}</span></div>
+                            [#if vizitka.email?length > 0]
+                                <div><i class="las la-at"></i> <span>${vizitka.email}</span></div>
+                            [/#if]
+                            [#if vizitka.telefon != ""]
+                                <div><i class="las la-phone-alt"></i> <span>${vizitka.telefon}</span></div>
+                            [/#if]
+                            [#if vizitka.web != ""]
+                                <div><i class="las la-globe"></i> <span>${vizitka.web}</span></div>
+                            [/#if]
+
+
                         </div>
                     </div>
                 </div>
             </a>
         [/#items]
+    [#else]
+        <div>
+            <em>Neobsahuje žádnou vizitku.</em>
+        </div>
     [/#list]
 </div>
 </body>

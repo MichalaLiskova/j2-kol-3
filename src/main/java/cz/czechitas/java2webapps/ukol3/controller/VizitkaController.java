@@ -14,8 +14,10 @@ import java.util.List;
 @Controller
 public class VizitkaController {
     private List<Vizitka> vizitky = List.of(
-            new Vizitka("Pat a Mat", "Pat a Mat s.r.o.", "Pražská 84", "28101 Velim", "patamat@patamat.cz", "777853984", "www.pataamat.net"),
-            new Vizitka("Horses", "Horses a.s.", "Hluboš 149", "26222 Hluboš", "horses@horses.cz", "604777950", "")
+            new Vizitka("Magdaléna Dobromila", "Pat a Mat s.r.o.", "Pražská 84", "28101 Velim", "patamat@patamat.cz", "777853984", "www.pataamat.net"),
+            new Vizitka("Jakub Vtipný", "Horses a.s.", "Hluboš 149", "26222 Hluboš", "horses@horses.cz", "604777950", ""),
+            new Vizitka("Jarmila Vzpurná", "CHS Shipperke", "Zahořany 37", "25401 Okrouhlo Zahořany", "", "", ""),
+            new Vizitka("Štěpán Kostelecký", "Cat Axis s.r.o.", "Papírníkova 616", "14000 Praha 4", "", "", "")
     );
 
 
